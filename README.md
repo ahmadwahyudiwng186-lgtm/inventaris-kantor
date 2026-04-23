@@ -1,3 +1,13 @@
+# Identitas 
+- Ahmad Wahyudi
+- 220101003
+- SI 22A1
+
+## Penjelasan Tema Kasus
+Sistem Inventaris Kantor merupakan aplikasi berbasis web yang digunakan untuk mengelola data inventaris barang pada lingkungan perkantoran. Sistem ini dikembangkan untuk mempermudah proses pencatatan, pengelolaan, serta pemantauan data barang secara terintegrasi.
+
+Aplikasi menyediakan fitur pengelolaan data barang meliputi penambahan data, perubahan data, penghapusan data, serta penampilan informasi inventaris melalui dashboard admin.
+
 <<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
