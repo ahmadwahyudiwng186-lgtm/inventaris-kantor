@@ -24,6 +24,10 @@
                class="block px-3 py-2 rounded-lg hover:bg-slate-700 {{ request()->routeIs('barang.*') ? 'bg-slate-700 text-cyan-300' : '' }}">
                 📋 Data Barang
             </a>
+            <a href="{{ route('pegawai.index') }}"
+               class="block px-3 py-2 rounded-lg hover:bg-slate-700 {{ request()->routeIs('pegawai.*') ? 'bg-slate-700 text-cyan-300' : '' }}">
+                👥 Data Pegawai
+            </a>
         </nav>
 
         <div class="border-t border-slate-700 pt-4 mt-4">

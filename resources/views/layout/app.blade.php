@@ -22,6 +22,9 @@
             <a href="{{ route('barang.index') }}" class="block hover:text-cyan-300">
                 Data Barang
             </a>
+            <a href="{{ route('pegawai.index') }}" class="block hover:text-cyan-300">
+                Data Pegawai
+            </a>
         </nav>
     </aside>
 
